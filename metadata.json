@@ -1,0 +1,6 @@
+{
+  "name": "Professor English",
+  "description": "A friendly, mobile-friendly English conversation and learning chatbot for adult beginning ESL students (A1 level).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
